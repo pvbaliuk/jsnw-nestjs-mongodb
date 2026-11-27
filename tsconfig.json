@@ -1,22 +1,41 @@
 {
   "compilerOptions": {
-    "module": "CommonJS",
-    "target": "ES2024",
-    "moduleResolution": "Node",
+    "newLine": "lf",
+    "composite": false,
+
     "rootDir": "./src",
-    "outDir": "./dist/lib",
-    "declaration": true,
+    "outDir": "./dist",
+
+    "target": "ES2021",
+    "lib": ["ES2021"],
+    "types": ["node"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "verbatimModuleSyntax": false,
+    "noEmit": false,
+    "useDefineForClassFields": true,
     "experimentalDecorators": true,
     "emitDecoratorMetadata": true,
-    "declarationDir": "./dist/types",
+
+    "allowJs": true,
+    "checkJs": false,
     "skipLibCheck": true,
-    "esModuleInterop": true
+
+    "noImplicitAny": true,
+    "strictFunctionTypes": true,
+    "strictBindCallApply": true,
+    "strictNullChecks": true,
+    "noUnusedLocals": false,
+    "noImplicitThis": true,
+    "noImplicitReturns": true,
+    "noUnusedParameters": false,
+    "noFallthroughCasesInSwitch": true,
+    "forceConsistentCasingInFileNames": true,
+    "allowUnreachableCode": true,
+    "customConditions": ["dev"]
   },
-  "include": [
-    "./src/**/*"
-  ],
-  "exclude": [
-    "node_modules",
-    "dist"
-  ]
+  "include": ["./src/**/*"],
+  "exclude": ["./tests/*.spec.ts"]
 }

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://json.schemastore.org/pnpm-workspace.json
+blockExoticSubdeps: true
+catalog:
+  '@jsnw/errors': ^0.2.0
+  '@nestjs/common': ^11.2.11
+  '@nestjs/core': ^11.2.11
+  '@types/node': ^26.6.6
+  mongodb: ^7.9.1
+  oxfmt: ^0.79.0
+  tsdown: ^0.23.7
+  typescript: 5.9.3
+  zod: ^4.6.7
+catalogMode: strict
+minimumReleaseAge: 10080 # 7 days
+minimumReleaseAgeExclude:
+  - '@jsnw/*'
+minimumReleaseAgeIgnoreMissingTime: false
+catalogPrune: true
+trustPolicy: no-downgrade
+trustPolicyIgnoreAfter: 30240 # 21 days

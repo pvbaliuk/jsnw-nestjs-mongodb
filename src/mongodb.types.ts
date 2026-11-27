@@ -1,4 +1,4 @@
-import type {MongoClientOptions} from 'mongodb';
+import type {IndexDirection, MongoClientOptions} from 'mongodb';
 
 export type MongodbOptions = {
     host: string;
@@ -7,3 +7,5 @@ export type MongodbOptions = {
     clientOptions?: MongoClientOptions;
     autoConnect?: boolean;
 };
+
+export type IndexKey = {[key: string]: IndexDirection};

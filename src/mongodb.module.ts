@@ -1,21 +1,18 @@
 import {Module, type DynamicModule} from '@nestjs/common';
-import type {MongodbOptions} from './mongodb.types';
+
 import {MongodbCoreModule} from './mongodb-core.module';
+import type {MongodbOptions} from './mongodb.types';
 
 @Module({})
-export class MongodbModule{
-
+export class MongodbModule {
     /**
      * @param {MongodbOptions} options
-     * @return {DynamicModule}
+     * @returns {DynamicModule}
      */
-    public static forRoot(options: MongodbOptions): DynamicModule{
+    public static forRoot(options: MongodbOptions): DynamicModule {
         return {
             module: MongodbModule,
-            imports: [
-                MongodbCoreModule.forRoot(options)
-            ]
+            imports: [MongodbCoreModule.forRoot(options)],
         };
     }
-
 }
