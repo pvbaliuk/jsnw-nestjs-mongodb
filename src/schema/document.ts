@@ -6,26 +6,26 @@ import {currentTimestamp} from './utils';
 //region Shapes
 
 type WithTimestampsShape = {
-    created_at: z.ZodDefault<z.ZodDate>;
-    updated_at: z.ZodDefault<z.ZodDate>;
+    createdAt: z.ZodDefault<z.ZodDate>;
+    updatedAt: z.ZodDefault<z.ZodDate>;
 };
 
 /** @returns {WithTimestampsShape} */
 export function withTimestamps(): WithTimestampsShape {
     return {
-        created_at: z.date().default(currentTimestamp),
-        updated_at: z.date().default(currentTimestamp),
+        createdAt: z.date().default(currentTimestamp),
+        updatedAt: z.date().default(currentTimestamp),
     };
 }
 
 type WithSoftDeleteShape = {
-    deleted_at: z.ZodDefault<z.ZodNullable<z.ZodDate>>;
+    deletedAt: z.ZodDefault<z.ZodNullable<z.ZodDate>>;
 };
 
 /** @returns {WithSoftDeleteShape} */
 export function withSoftDelete(): WithSoftDeleteShape {
     return {
-        deleted_at: z.date().nullable().default(null),
+        deletedAt: z.date().nullable().default(null),
     };
 }
 
